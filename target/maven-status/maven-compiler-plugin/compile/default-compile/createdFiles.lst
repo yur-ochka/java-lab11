@@ -1,0 +1,9 @@
+ua\example\db\DBConnection.class
+ua\example\dao\EmployeeDAO.class
+ua\example\model\Task.class
+ua\example\Main.class
+ua\example\db\DBConfig.class
+ua\example\dao\DepartmentDAO.class
+ua\example\model\Department.class
+ua\example\model\Employee.class
+ua\example\dao\TaskDAO.class
